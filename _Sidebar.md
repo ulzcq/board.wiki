@@ -1,0 +1,3 @@
+- **[기술 & 이슈 정리]**
+  - [Spring Security 간단 개념 잡기](https://github.com/ulzcq/board/wiki/Spring-Security-%EC%8B%A4%EC%A0%84-%EA%B0%9C%EB%85%90-%EC%9E%A1%EA%B8%B0)
+  - [JWT 적용해보기](#)
